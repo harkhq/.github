@@ -12,6 +12,7 @@ hark records your meetings and turns them into transcripts, summaries, minutes, 
 | --- | --- |
 | [harkd](https://github.com/harkhq/harkd) | Recording daemon and transcription engine |
 | [browser-extensions](https://github.com/harkhq/browser-extensions) | Browser extensions for capturing meeting audio |
+| [ui](https://github.com/harkhq/ui) | Shared web frontend — recording dashboard and transcript viewer |
 | [desktop](https://github.com/harkhq/desktop) | Desktop application |
 
 ## Get involved
